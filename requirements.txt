@@ -1,0 +1,6 @@
+geopandas
+fiona
+geopy
+matplotlib
+contextily
+jupyter
